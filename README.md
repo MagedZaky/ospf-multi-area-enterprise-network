@@ -22,3 +22,4 @@ Open `OSPF_Project.pkt` in Cisco Packet Tracer 8.2 or a compatible version.
 ## Verification note
 
 The accompanying report says the saved project does not include OSPF neighbor tables, routing tables, ping results, or traceroute results. It documents the saved configuration and expected behavior; it does not claim that runtime connectivity tests passed. Use the verification commands in the report to check the topology in Packet Tracer.
+
